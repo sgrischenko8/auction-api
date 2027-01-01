@@ -1,0 +1,7 @@
+* text=auto
+# Prettier у бекенді вимагає CRLF
+*.ts text eol=crlf
+*.png binary
+*.jpg binary
+*.webp binary
+*.ico binary

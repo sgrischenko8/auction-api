@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+.env
+*.tsbuildinfo
+*.pid
+*.zip
+*.log
+
+# Локальні налаштування для агентів
+CLAUDE.md
+AGENTS.md
